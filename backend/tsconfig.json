@@ -6,6 +6,6 @@
         "checkJs": true,
         "noEmitOnError": true
     },
-    "include": ["src/**/*", "server.ts"],
+    "include": ["src/**/*"],
     "exclude": ["node_modules", "dist"]
 }
