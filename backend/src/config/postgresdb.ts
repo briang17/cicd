@@ -1,11 +1,12 @@
 import { Pool } from "pg";
+import env from "./env.js";
 
 const dbConnectionConfig = {
-    user: "paperuser",
-    database: "paperdb",
-    password: "password",
-    port: 5432,
-    host: "paperdb",
+    user: env.POSTGRES_DB_USER,
+    database: env.POSTGRES_DB_NAME,
+    password: env.POSTGRES_DB_PASSWORD,
+    port: env.POSTGRES_PORT,
+    host: env.POSTGRES_HOST,
 };
 
 const poolConfig = {

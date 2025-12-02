@@ -1,8 +1,8 @@
-import { randomUUID } from "node:crypto";
+import { randomUUID, UUID } from "node:crypto";
 
 export class UserModel {
     constructor(
-        private readonly id: string,
+        private readonly id: UUID,
         private name: string,
     ) {}
 
@@ -18,26 +18,16 @@ export class UserModel {
         return new UserModel(user.id, user.name);
     }
 
-    getId() {
+    getId(): UUID {
         return this.id;
     }
 
-    getName() {
+    getName(): string {
         return this.name;
     }
 
     setName(name: string) {
         this.name = name;
         return this;
-    }
-}
-
-class User {
-    private id: string | undefined;
-    private name: string | undefined;
-
-    constructor(id?: string, name?: string) {
-        this.name = name;
-        this.id = id;
     }
 }

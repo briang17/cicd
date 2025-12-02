@@ -33,6 +33,7 @@
     "dependencies": {
         "@types/nodemon": "^1.19.6",
         "@types/pg": "^8.15.5",
+        "envsafe": "^2.0.3",
         "express": "^5.1.0",
         "pg": "^8.16.3"
     }

@@ -1,0 +1,18 @@
+services:
+    proxy:
+        image: nginx:latest
+        ports:
+            - "80:80"
+        networks:
+            - app-network
+    postgresdb:
+        image: postgres:latest
+        volumes:
+            - postgresdb-data:/var/lib/postgresql/data
+        networks:
+            - app-network
+volumes:
+    postgresdb-data:
+networks:
+    app-network:
+        driver: bridge
